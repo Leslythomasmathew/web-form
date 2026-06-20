@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favourite Football Player Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1> Favourite Football Player Survey</h1>
+    <p class="subtitle">
+        Tell us about your favourite football player
+    </p>
+
+    <form id="playerForm">
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="example@gmail.com">
+
+        <label for="player">Favourite Football Player</label>
+        <select id="player">
+            <option value="">Select a Player</option>
+            <option>Lionel Messi</option>
+            <option>Cristiano Ronaldo</option>
+            <option>Kylian Mbappé</option>
+            <option>Neymar Jr</option>
+            <option>Erling Haaland</option>
+            <option>Kevin De Bruyne</option>
+        </select>
+
+        <label>Why do you like this player?</label>
+        <textarea id="reason" rows="5" placeholder="Write your reason..."></textarea>
+
+        <button type="submit">Submit</button>
+
+        <p id="message"></p>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
